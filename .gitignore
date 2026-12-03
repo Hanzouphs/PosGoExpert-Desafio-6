@@ -1,0 +1,6 @@
+*.exe
+*.test
+/loadtester
+/bin/
+.idea/
+.vscode/
